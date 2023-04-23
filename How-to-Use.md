@@ -1,3 +1,4 @@
 This page will walk you through how to download, install, and use the hardware monitor application. The easiest way to start using this application is through Visual Studio 2022, as it has helpful error messages and a simple user interface to get started. You can download Visual Studio 2022 [here](https://visualstudio.microsoft.com/vs/). Make sure you download the community version (unless you're willing to pay). You also need to make sure to download the .NET SDK version 6.0 or higher (6.0 is recommended), which you can get [here](https://dotnet.microsoft.com/en-us/download). Depending on your version of Windows and your CPU, you'll need to choose either the x86, x64, or ARM64 version. Once these are both downloaded, you can use Visual Studio's "Clone a Repository" option to clone this repo. 
 ![image](https://user-images.githubusercontent.com/98436674/233819489-0cdf4f6a-0712-4b2e-a452-170538935aad.png)
+Then copy and paste the HTTPS link 
  
