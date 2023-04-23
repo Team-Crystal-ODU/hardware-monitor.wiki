@@ -1,1 +1,1 @@
-This page will walk you through how to download, install, and use the hardware monitor application. To begin this application, you'll need 
+This page will walk you through how to download, install, and use the hardware monitor application. The easiest way to start using this application is through Visual Studio 2022, as it has helpful error messages and a simple user interface to get started. You can download Visual Studio 2022 [here](https://visualstudio.microsoft.com/vs/)
