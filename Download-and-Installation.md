@@ -21,7 +21,10 @@ Congratulations! You've downloaded the first NuGet package to get this applicati
 
 ![2023-04-23 (5)](https://user-images.githubusercontent.com/98436674/233820239-cb5dc7ee-039e-4c7e-8813-fbee2f5862a0.png)
 
-Repeat this process one more time for the third package needed to run the application, **NewtonSoft.Json (13.0.3)**. At this point, you should have all the packages necessary for running the app downloaded. Finally, you'll need to connect to the **Old Dominion University CS VPN** in order to get access to our database. Instructions on how to download and use **Forticlient VPN** to connect to the ODU servers can be found [here](https://systems.cs.odu.edu/images/2/2c/FORTICLIENT_VPN.pdf). Once you're connected, make sure you select HardwareMonitor from the Startup Projects dropdown menu, then press play on the right of that menu. Assuming you did everything correctly, you should see an output similar to mine:
+Repeat this process one more time for the third package needed to run the application, **NewtonSoft.Json (13.0.3)**. At this point, you should have all the packages necessary for running the app downloaded. 
+
+# ODU VPN
+Finally, you'll need to connect to the **Old Dominion University CS VPN** in order to get access to our database. Instructions on how to download and use **Forticlient VPN** to connect to the ODU servers can be found [here](https://systems.cs.odu.edu/images/2/2c/FORTICLIENT_VPN.pdf). Once you're connected, make sure you select HardwareMonitor from the Startup Projects dropdown menu, then press play on the right of that menu. Assuming you did everything correctly, you should see an output similar to mine:
  
 ![2023-04-23 (6)](https://user-images.githubusercontent.com/98436674/233820560-34e45e83-41a5-45a8-a3a2-a8e01db49fc2.png)
 
