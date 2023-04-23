@@ -1,0 +1,1 @@
+This page will walk you through how to download, install, and use the hardware monitor application. To begin this application, you'll need 
