@@ -43,10 +43,15 @@ Now that you have FortiClient VPN installed, we have to configure the connection
 ![configure](https://user-images.githubusercontent.com/92037227/235225913-2d802262-1db2-4446-b6b2-e391917a8dc3.PNG)
 
 In the screen that follows, enter the following configuration as described and as shown in the image: 
+
 a. VPN: Select **IPsec VPN**.
+
 b. Connection Name: Name of your choosing (e.g. CS VPN)
+
 c. Description: Any
+
 d. Remote Gateway: **128.82.11.11**
+
 e. Authentication Method: Pre-shared key (**DnS6fS7Zm^&***)
 
 ![vpnconfigsettings](https://user-images.githubusercontent.com/92037227/235226999-398dd80b-1a52-406d-bf1c-3ff529dc117f.PNG)
